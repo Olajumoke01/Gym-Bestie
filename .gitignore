@@ -1,0 +1,9 @@
+.vscode/settings.json
+*.DS_Store
+.env
+*.pyc
+*database.ini
+__pycache__/
+/setup.py
+*.egg-info
+playground.sql

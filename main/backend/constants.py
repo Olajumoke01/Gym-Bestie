@@ -1,0 +1,2 @@
+SINGLE_EXERCISE_TABLE_NAME = "workout_exercises"
+WORKOUT_SESSIONS_TABLE_NAME = "workout"
