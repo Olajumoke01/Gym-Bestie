@@ -13,10 +13,10 @@ def config(filename='database.ini', section='postgresql'):
 
     # prefer an explicit path next to this module, but accept common alternatives
     candidate_paths = [
-        os.path.join(script_dir, filename),               # main/backend/<filename>
-        os.path.join(script_dir, '..', filename),         # main/<filename>
-        os.path.join(script_dir, '..', 'tests', filename),# main/tests/<filename>
-        filename                                         # as-given (absolute or cwd-relative)
+        os.path.join(script_dir, filename),               
+        os.path.join(script_dir, '..', filename),      
+        os.path.join(script_dir, '..', 'tests', filename),
+        filename                                         
     ]
 
     # read the first existing config file we find
@@ -29,10 +29,8 @@ def config(filename='database.ini', section='postgresql'):
             break
 
     if not found:
-        # let ConfigParser try to read the original filename (may raise later)
         parser.read(filename)
 
-    # get section, default to postgresql
     db = {}
     if parser.has_section(section):
         params = parser.items(section)
